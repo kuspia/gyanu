@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 360
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 15,
+      "correct": 8,
+      "wrong": 7,
+      "accuracy": 53.3,
+      "topics": "Gravitation ",
+      "topicList": [
+        "Gravitation"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 12,
+      "correct": 8,
+      "wrong": 4,
+      "accuracy": 66.7,
+      "topics": "Ald",
+      "topicList": [
+        "Ald"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 80,
+      "correct": 64,
+      "wrong": 16,
+      "accuracy": 80,
+      "topics": "Biotechnology \nCell both",
+      "topicList": [
+        "Biotechnology",
+        "Cell both"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 107,
+    "correct": 80,
+    "wrong": 27,
+    "accuracy": 74.8
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-02T18:38:33+05:30",
+  "source": "web"
+}
