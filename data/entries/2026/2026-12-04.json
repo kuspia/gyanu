@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 390
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 26,
+      "correct": 19,
+      "wrong": 7,
+      "accuracy": 73.1,
+      "topics": "Shm",
+      "topicList": [
+        "Shm"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 25,
+      "correct": 19,
+      "wrong": 6,
+      "accuracy": 76,
+      "topics": "Alc",
+      "topicList": [
+        "Alc"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 53,
+      "correct": 43,
+      "wrong": 10,
+      "accuracy": 81.1,
+      "topics": "Resp",
+      "topicList": [
+        "Resp"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 104,
+    "correct": 81,
+    "wrong": 23,
+    "accuracy": 77.9
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-05T22:05:00+05:30",
+  "source": "web"
+}
