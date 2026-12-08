@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 360
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 24,
+      "correct": 19,
+      "wrong": 5,
+      "accuracy": 79.2,
+      "topics": "Semiconductor ",
+      "topicList": [
+        "Semiconductor"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 29,
+      "correct": 22,
+      "wrong": 7,
+      "accuracy": 75.9,
+      "topics": "Biomolecules ",
+      "topicList": [
+        "Biomolecules"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 60,
+      "correct": 50,
+      "wrong": 10,
+      "accuracy": 83.3,
+      "topics": "Flowering ",
+      "topicList": [
+        "Flowering"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 113,
+    "correct": 91,
+    "wrong": 22,
+    "accuracy": 80.5
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-08T19:53:52+05:30",
+  "source": "web"
+}
