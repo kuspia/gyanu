@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 390
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 29,
+      "correct": 22,
+      "wrong": 7,
+      "accuracy": 75.9,
+      "topics": "Semi",
+      "topicList": [
+        "Semi"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 25,
+      "correct": 19,
+      "wrong": 6,
+      "accuracy": 76,
+      "topics": "Bio",
+      "topicList": [
+        "Bio"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 60,
+      "correct": 50,
+      "wrong": 10,
+      "accuracy": 83.3,
+      "topics": "Flowering ",
+      "topicList": [
+        "Flowering"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 114,
+    "correct": 91,
+    "wrong": 23,
+    "accuracy": 79.8
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-09T23:34:16+05:30",
+  "source": "web"
+}
