@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 390
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 30,
+      "correct": 22,
+      "wrong": 8,
+      "accuracy": 73.3,
+      "topics": "Semi",
+      "topicList": [
+        "Semi"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 24,
+      "correct": 17,
+      "wrong": 7,
+      "accuracy": 70.8,
+      "topics": "Bio",
+      "topicList": [
+        "Bio"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 63,
+      "correct": 52,
+      "wrong": 11,
+      "accuracy": 82.5,
+      "topics": "Flowering ",
+      "topicList": [
+        "Flowering"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 117,
+    "correct": 91,
+    "wrong": 26,
+    "accuracy": 77.8
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": {
+    "subjects": {
+      "physics": {
+        "attempted": 26,
+        "correct": 22,
+        "wrong": 4,
+        "accuracy": 84.6
+      },
+      "chemistry": {
+        "attempted": 25,
+        "correct": 18,
+        "wrong": 7,
+        "accuracy": 72
+      },
+      "biology": {
+        "attempted": 75,
+        "correct": 69,
+        "wrong": 6,
+        "accuracy": 92
+      }
+    },
+    "totals": {
+      "attempted": 126,
+      "correct": 109,
+      "wrong": 17,
+      "accuracy": 86.5
+    },
+    "score": 419,
+    "maxScore": 720,
+    "reflection": "कुछ टॉपिक्स में क्लैरिटी न होने की वजह से काफ़ी सारे क्वेश्चंस गलत हुए। और जैसे कुछ बहुत सारे बड़े क्वेश्चंस आ जाते हैं, जिसमें पढ़ने में बहुत टाइम लग जाता है। तो मतलब कितना मन भी नहीं करता सॉल्व करने में, तो उसमें काफ़ी टाइम चला जाता है और मोस्टली क्वेश्चन गलत होता है। तीसरा ये भी है कि सर्शन रीजन जैसे सवाल और मतलब इसी टाइप के सवाल भी काफ़ी गलत हुए। कुछ फिजिक्स और केमिस्ट्री में कुछ टॉपिक्स में क्लैरिटी न होने की मतलब सही से नहीं पढ़ा हुआ था या क्लैरिटी नहीं होने की वजह से काफ़ी क्वेश्चन गलत हुए। बायो में मेरी छोटी-छोटी कुछ गलतियाँ थी।"
+  },
+  "remarks": null,
+  "submittedAt": "2026-12-12T11:41:36+05:30",
+  "source": "web"
+}
