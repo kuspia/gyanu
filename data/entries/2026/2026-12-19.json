@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 390
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 30,
+      "correct": 9,
+      "wrong": 21,
+      "accuracy": 30,
+      "topics": "Wave",
+      "topicList": [
+        "Wave"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 26,
+      "correct": 20,
+      "wrong": 6,
+      "accuracy": 76.9,
+      "topics": "Bio",
+      "topicList": [
+        "Bio"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 62,
+      "correct": 52,
+      "wrong": 10,
+      "accuracy": 83.9,
+      "topics": "Evo",
+      "topicList": [
+        "Evo"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 118,
+    "correct": 81,
+    "wrong": 37,
+    "accuracy": 68.6
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-20T23:47:05+05:30",
+  "source": "web"
+}
