@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 330
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 22,
+      "correct": 16,
+      "wrong": 6,
+      "accuracy": 72.7,
+      "topics": "Ray",
+      "topicList": [
+        "Ray"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 26,
+      "correct": 20,
+      "wrong": 6,
+      "accuracy": 76.9,
+      "topics": "P block",
+      "topicList": [
+        "P block"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 50,
+      "correct": 41,
+      "wrong": 9,
+      "accuracy": 82,
+      "topics": "Chemical ",
+      "topicList": [
+        "Chemical"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 98,
+    "correct": 77,
+    "wrong": 21,
+    "accuracy": 78.6
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-26T22:14:25+05:30",
+  "source": "web"
+}
