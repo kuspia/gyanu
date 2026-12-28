@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 390
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 28,
+      "correct": 21,
+      "wrong": 7,
+      "accuracy": 75,
+      "topics": "Rotational ",
+      "topicList": [
+        "Rotational"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 30,
+      "correct": 22,
+      "wrong": 8,
+      "accuracy": 73.3,
+      "topics": "Iso",
+      "topicList": [
+        "Iso"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 59,
+      "correct": 49,
+      "wrong": 10,
+      "accuracy": 83.1,
+      "topics": "Human health ",
+      "topicList": [
+        "Human health"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 117,
+    "correct": 92,
+    "wrong": 25,
+    "accuracy": 78.6
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": {
+    "subjects": {
+      "physics": {
+        "attempted": 22,
+        "correct": 19,
+        "wrong": 3,
+        "accuracy": 86.4
+      },
+      "chemistry": {
+        "attempted": 28,
+        "correct": 17,
+        "wrong": 11,
+        "accuracy": 60.7
+      },
+      "biology": {
+        "attempted": 76,
+        "correct": 64,
+        "wrong": 12,
+        "accuracy": 84.2
+      }
+    },
+    "totals": {
+      "attempted": 126,
+      "correct": 100,
+      "wrong": 26,
+      "accuracy": 79.4
+    },
+    "score": 374,
+    "maxScore": 720,
+    "reflection": "फिजिक्स में मेरे क्वेश्चन गलत होने का रीजन ये है कि मैंने बहुत सारे फर्जी के क्वेश्चन अटेम्ट किए और जिस पर मुझे कमांड नहीं था, वो भी मैंने अटेम्ट किया। जैसे कुछ क्वेश्चन मुझे आते थे, दो ऑप्शन में कन्फ्यूजन हुआ गलती हो गई और कुछ कैल्कुलेशन मिस्टेक्स हुई हैं। बाकी जो क्वेश्चन मैंने नहीं आते थे, उसी पे मेरा मार्क्स बच गया और नॉन-नेगेटिव मार्किंग होती है केमिस्ट्री में भी, क्या कहते हैं, केमिस्ट्री में थोड़ा थ्योरी गड़बड़ हो गई ऑर्गेनिक केमिस्ट्री थी, ऑर्गेनिक में मुझे याद करने में थोड़ी दिक्कत थी, वहाँ पे थोड़ा मामला फँस गया। बाकी फिजिकल केमिस्ट्री में ये हुआ कि कुछ कैल्कुलेशन मिस्टेक्स हो गई और बायो का ओवरऑल तो सही था, मतलब कुछ क्वेश्चन जो मेरे नहीं बने, जो कि मैंने शायद सही से पढ़े नहीं थे और कहते हैं कि क्या कहते हैं वहाँ और कुछ सिली मिस्टेक, जैसे कि ध्यान से क्वेश्चन न पढ़ना, उसी पे ये जो सात- आठ क्वेश्चन गलत हुए हो"
+  },
+  "remarks": null,
+  "submittedAt": "2026-12-28T20:43:07+05:30",
+  "source": "web"
+}
