@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 120
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "topics": null,
+      "topicList": [],
+      "studied": false
+    },
+    "chemistry": {
+      "attempted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "accuracy": null,
+      "topics": null,
+      "topicList": [],
+      "studied": false
+    },
+    "biology": {
+      "attempted": 45,
+      "correct": 37,
+      "wrong": 8,
+      "accuracy": 82.2,
+      "topics": "Human health ",
+      "topicList": [
+        "Human health"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 45,
+    "correct": 37,
+    "wrong": 8,
+    "accuracy": 82.2
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-29T22:41:42+05:30",
+  "source": "web"
+}
