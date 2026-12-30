@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 360
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 29,
+      "correct": 22,
+      "wrong": 7,
+      "accuracy": 75.9,
+      "topics": "Thermo",
+      "topicList": [
+        "Thermo"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 28,
+      "correct": 20,
+      "wrong": 8,
+      "accuracy": 71.4,
+      "topics": "Iso",
+      "topicList": [
+        "Iso"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 53,
+      "correct": 44,
+      "wrong": 9,
+      "accuracy": 83,
+      "topics": "Evo",
+      "topicList": [
+        "Evo"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 110,
+    "correct": 86,
+    "wrong": 24,
+    "accuracy": 78.2
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2026-12-30T22:17:51+05:30",
+  "source": "web"
+}
