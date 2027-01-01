@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "wakeUpTime": "08:00",
+  "wakeUpMinutes": 480,
+  "studyTime": {
+    "totalMinutes": 420
+  },
+  "subjects": {
+    "physics": {
+      "attempted": 31,
+      "correct": 23,
+      "wrong": 8,
+      "accuracy": 74.2,
+      "topics": "Thermo",
+      "topicList": [
+        "Thermo"
+      ],
+      "studied": true
+    },
+    "chemistry": {
+      "attempted": 28,
+      "correct": 22,
+      "wrong": 6,
+      "accuracy": 78.6,
+      "topics": "Bio\nNomen",
+      "topicList": [
+        "Bio",
+        "Nomen"
+      ],
+      "studied": true
+    },
+    "biology": {
+      "attempted": 60,
+      "correct": 49,
+      "wrong": 11,
+      "accuracy": 81.7,
+      "topics": "Biotechnology ",
+      "topicList": [
+        "Biotechnology"
+      ],
+      "studied": true
+    }
+  },
+  "totals": {
+    "attempted": 119,
+    "correct": 94,
+    "wrong": 25,
+    "accuracy": 79
+  },
+  "mockPaper": {
+    "taken": false,
+    "experience": null
+  },
+  "paperAnalysis": null,
+  "remarks": null,
+  "submittedAt": "2027-01-01T20:03:37+05:30",
+  "source": "web"
+}
